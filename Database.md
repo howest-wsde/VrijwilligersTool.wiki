@@ -4,6 +4,10 @@
 
 ![alt tag](http://i.imgur.com/sPyZak3.png)
 
+## New Schema
+
+![alt tag](http://i.imgur.com/FC1Clob.png)
+
 # Querry(sql)
 ```
 use homestead;
