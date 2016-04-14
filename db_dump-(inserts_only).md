@@ -1,12 +1,29 @@
 # SQL
 ```
+-- MySQL dump 10.13  Distrib 5.7.9, for Win64 (x86_64)
+--
+-- Host: 127.0.0.1    Database: homestead
+-- ------------------------------------------------------
+-- Server version	5.7.11
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
 --
 -- Dumping data for table `contact`
 --
 
 LOCK TABLES `contact` WRITE;
 /*!40000 ALTER TABLE `contact` DISABLE KEYS */;
-INSERT INTO `contact` VALUES (1,'jelle.criel@student.howest.be','Sint-Corneliusstraat 7\r\n9280 Lebbeke','0477459599','2016-03-10 14:58:35'),(2,'koen.cornelis@howest.be','ergens in eeklo','1231231231','2016-03-10 14:58:35'),(3,'kurt.callewaert@howest.be','roeselare al tegaere','4564564564','2016-03-10 14:58:35'),(4,'koen.cornelis@howest.be',NULL,NULL,'2016-03-15 15:10:08'),(5,'road@runner.com','roadrunner street','0477459599','2016-04-12 13:42:24');
+INSERT INTO `contact` (`Id`, `Email`, `Address`, `Telephone`, `last_update`) VALUES (1,'jelle.criel@student.howest.be','Sint-Corneliusstraat 7\r\n9280 Lebbeke','0477459599','2016-03-10 14:58:35'),(2,'koen.cornelis@howest.be','ergens in eeklo','1231231231','2016-03-10 14:58:35'),(3,'kurt.callewaert@howest.be','roeselare al tegaere','4564564564','2016-03-10 14:58:35'),(4,'koen.cornelis@howest.be',NULL,NULL,'2016-03-15 15:10:08'),(5,'road@runner.com','roadrunner street','0477459599','2016-04-12 13:42:24');
 /*!40000 ALTER TABLE `contact` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -16,7 +33,7 @@ UNLOCK TABLES;
 
 LOCK TABLES `organisation` WRITE;
 /*!40000 ALTER TABLE `organisation` DISABLE KEYS */;
-INSERT INTO `organisation` VALUES (1,'Howest Brugge','Beter dan kortrijk',1,1,'2016-03-10 14:59:38'),(2,'Vives','for pussies',2,2,'2016-03-10 14:59:38'),(3,'ACME','capturing roadrunner since 1988!',5,13,NULL);
+INSERT INTO `organisation` (`Id`, `Name`, `Description`, `Contact`, `Creator`, `last_update`) VALUES (1,'Howest Brugge','Beter dan kortrijk',1,1,'2016-03-10 14:59:38'),(2,'Vives','for pussies',2,2,'2016-03-10 14:59:38'),(3,'ACME','capturing roadrunner since 1988!',5,13,NULL);
 /*!40000 ALTER TABLE `organisation` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -26,7 +43,7 @@ UNLOCK TABLES;
 
 LOCK TABLES `skill` WRITE;
 /*!40000 ALTER TABLE `skill` DISABLE KEYS */;
-INSERT INTO `skill` VALUES (3,'Being badass'),(2,'Database design'),(1,'Programming'),(4,'security');
+INSERT INTO `skill` (`Id`, `Name`) VALUES (3,'Being badass'),(2,'Database design'),(1,'Programming'),(4,'security');
 /*!40000 ALTER TABLE `skill` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -36,7 +53,7 @@ UNLOCK TABLES;
 
 LOCK TABLES `skillproficiency` WRITE;
 /*!40000 ALTER TABLE `skillproficiency` DISABLE KEYS */;
-INSERT INTO `skillproficiency` VALUES (1,1,10,'2016-03-10 15:01:08'),(2,2,9,'2016-03-10 15:01:08'),(3,1,8,'2016-03-10 15:01:08'),(4,2,7,'2016-03-10 15:01:08'),(5,3,6,'2016-03-10 15:01:08'),(6,4,5,'2016-03-10 15:01:08'),(7,2,4,'2016-03-10 15:01:08');
+INSERT INTO `skillproficiency` (`Id`, `Type`, `Proficiency`, `last_update`) VALUES (1,1,10,'2016-03-10 15:01:08'),(2,2,9,'2016-03-10 15:01:08'),(3,1,8,'2016-03-10 15:01:08'),(4,2,7,'2016-03-10 15:01:08'),(5,3,6,'2016-03-10 15:01:08'),(6,4,5,'2016-03-10 15:01:08'),(7,2,4,'2016-03-10 15:01:08');
 /*!40000 ALTER TABLE `skillproficiency` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -46,7 +63,7 @@ UNLOCK TABLES;
 
 LOCK TABLES `testimonial` WRITE;
 /*!40000 ALTER TABLE `testimonial` DISABLE KEYS */;
-INSERT INTO `testimonial` VALUES (1,'jelle be great student!',2,2,'2016-03-10 15:01:27');
+INSERT INTO `testimonial` (`Id`, `Value`, `Sender`, `Receiver`, `last_update`) VALUES (1,'jelle be great student!',2,2,'2016-03-10 15:01:27');
 /*!40000 ALTER TABLE `testimonial` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -56,7 +73,7 @@ UNLOCK TABLES;
 
 LOCK TABLES `vacancy` WRITE;
 /*!40000 ALTER TABLE `vacancy` DISABLE KEYS */;
-INSERT INTO `vacancy` VALUES (1,'stagestudent','elastic search enzo_test',NULL,NULL,NULL,1,NULL,'2016-03-10 14:56:46'),(2,'test','test-edit',NULL,NULL,NULL,1,NULL,'2016-03-10 14:56:57'),(3,'coole stagaire gezocht','some desc','2016-04-12 13:42:24','2016-04-12 13:42:24','2016-04-12 13:42:24',3,NULL,'2016-04-12 13:42:24');
+INSERT INTO `vacancy` (`Id`, `Title`, `Description`, `StartDate`, `EndDate`, `CreationTime`, `Organisation`, `Category`, `last_update`) VALUES (1,'stagestudent','elastic search enzo_test',NULL,NULL,NULL,1,NULL,'2016-03-10 14:56:46'),(2,'test','test-edit',NULL,NULL,NULL,1,NULL,'2016-03-10 14:56:57'),(3,'coole stagaire gezocht','some desc','2016-04-12 13:42:24','2016-04-12 13:42:24','2016-04-12 13:42:24',3,NULL,'2016-04-12 13:42:24');
 /*!40000 ALTER TABLE `vacancy` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -68,7 +85,6 @@ LOCK TABLES `vacancy_has_skillproficiency` WRITE;
 /*!40000 ALTER TABLE `vacancy_has_skillproficiency` DISABLE KEYS */;
 /*!40000 ALTER TABLE `vacancy_has_skillproficiency` ENABLE KEYS */;
 UNLOCK TABLES;
-
 
 --
 -- Dumping data for table `vacancycategory`
@@ -85,7 +101,7 @@ UNLOCK TABLES;
 
 LOCK TABLES `volunteer` WRITE;
 /*!40000 ALTER TABLE `volunteer` DISABLE KEYS */;
-INSERT INTO `volunteer` VALUES (1,'Jelle','CrielCriel','',NULL,1,'2016-03-14 13:52:14'),(2,'Koen','Cornelis','',NULL,2,'2016-03-10 15:02:30'),(3,'Kurt','Callewaert','',NULL,3,'2016-03-10 15:02:30'),(5,'jelle','criel','jelle','$2y$15$f7HhxWCkzcMTC6rK3TWd..ENTBZ/CVIWq8CB1qvhKiwjfFG1drjTS',1,'2016-03-15 14:11:36'),(12,'koen','cornelis','viking','$2y$15$i8Cp2v.ZmtSIjjqsxTSK3uX6w8waA0Ebd1TU3Xdt96PCCxOcw2Po.',4,'2016-03-15 15:10:08'),(13,'Benedikt','Beun','Beuntje','superveilig',5,'2016-04-12 13:42:24');
+INSERT INTO `volunteer` (`Id`, `FirstName`, `LastName`, `username`, `passphrase`, `Contact`, `last_update`) VALUES (1,'Jelle','CrielCriel','',NULL,1,'2016-03-14 13:52:14'),(2,'Koen','Cornelis','',NULL,2,'2016-03-10 15:02:30'),(3,'Kurt','Callewaert','',NULL,3,'2016-03-10 15:02:30'),(5,'jelle','criel','jelle','$2y$15$f7HhxWCkzcMTC6rK3TWd..ENTBZ/CVIWq8CB1qvhKiwjfFG1drjTS',1,'2016-03-15 14:11:36'),(12,'koen','cornelis','viking','$2y$15$i8Cp2v.ZmtSIjjqsxTSK3uX6w8waA0Ebd1TU3Xdt96PCCxOcw2Po.',4,'2016-03-15 15:10:08'),(13,'Benedikt','Beun','Beuntje','superveilig',5,'2016-04-12 13:42:24');
 /*!40000 ALTER TABLE `volunteer` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -95,7 +111,7 @@ UNLOCK TABLES;
 
 LOCK TABLES `volunteer_has_skillproficiency` WRITE;
 /*!40000 ALTER TABLE `volunteer_has_skillproficiency` DISABLE KEYS */;
-INSERT INTO `volunteer_has_skillproficiency` VALUES (1,1),(1,2),(2,2),(1,5),(3,7);
+INSERT INTO `volunteer_has_skillproficiency` (`volunteer_Id`, `skillproficiency_Id`) VALUES (1,1),(1,2),(2,2),(1,5),(3,7);
 /*!40000 ALTER TABLE `volunteer_has_skillproficiency` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -108,6 +124,5 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2016-04-14  8:57:10
-
+-- Dump completed on 2016-04-14  9:17:16
 ```
