@@ -10,7 +10,7 @@ os.system("python install_java_and_run_es.py")
 os.system("cd VrijwilligersTool")
 ```
 
-# fix_nginx.py
+## fix_nginx.py
 ```
 #!/usr/bin/env python2
 
