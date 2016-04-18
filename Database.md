@@ -8,6 +8,9 @@
 ### Update Schema
 `php bin/console doctrine:schema:update --force`
 
+### Validate schema
+`php bin/console doctrine:schema:validate`
+
 ## Schema
 
 ![alt tag](http://i.imgur.com/sPyZak3.png)
