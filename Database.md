@@ -13,7 +13,7 @@
 
 ## Schema
 
-![alt tag](http://i.imgur.com/mwxCWY0.png)
+![alt tag](http://i.imgur.com/znoSPlk.png)
 
 # Querry(sql)
 ```
