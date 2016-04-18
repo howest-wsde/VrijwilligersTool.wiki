@@ -1,5 +1,13 @@
 # Database
 
+## Commands
+
+### Create database
+`php bin/console doctrine:database:create`
+
+### Update Schema
+`php bin/console doctrine:schema:update --force`
+
 ## Schema
 
 ![alt tag](http://i.imgur.com/sPyZak3.png)
