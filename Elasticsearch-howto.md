@@ -4,7 +4,7 @@
 ```curl -XGET 'http://localhost:9200/homestead/_search?pretty=true&q=*:*'```
 
 ## Read all in type
-```curl -XGET 'localhost:9200/homestead/volunteer/_search?pretty=true' -d '{ "query" : {"match_all" : { } } }'```
+```curl -XGET 'localhost:9200/homestead/person/_search?pretty=true' -d '{ "query" : {"match_all" : { } } }'```
 
 
 ## Get all indices:
