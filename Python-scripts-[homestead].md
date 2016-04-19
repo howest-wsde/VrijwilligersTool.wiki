@@ -19,7 +19,7 @@ import os
 fileToSearch = "/etc/nginx/sites-enabled/stage.dev"
 
 textToSearch_index = "index index.html index.htm index.php;"
-textToReplace_index = "index app.php;"
+textToReplace_index = "index app_dev.php;"
 
 textToSearch_location = "try_files $uri $uri/ /index.php?$query_string;"
 textToReplace_location = "try_files $uri $uri/ /app_dev.php?$args;"
