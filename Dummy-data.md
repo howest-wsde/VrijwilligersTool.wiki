@@ -1,5 +1,5 @@
 # Dummy Test data for the database
-
+```
 USE homestead;
  
 INSERT INTO `person` (`id`,`firstname`,`lastname`,`username`,`passphrase`,`street`,`number`,`postalcode`,`bus`,`city`,`email`,`telephone`,`linkedin_url`) VALUES (1,'Thibault','Durnez','ThibaultDurnez','$2y$15$aKi1WxtlgxEIJxpm2SuLkuhd2OqMhw.yZKhDPwoBwesDOchCmBoP.','Ter Gracht',64,8560,NULL,'Moorsele','thibault.durnez@student.howest.be','0476455909','thibault');
@@ -80,3 +80,4 @@ INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (1,19);
 INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (2,3);
 INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (2,23);
 INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (3,8);
+```
