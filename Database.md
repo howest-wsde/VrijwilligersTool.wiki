@@ -20,7 +20,7 @@ php bin/console doctrine:schema:update --force
 
 ## Schema
 
-![alt tag](http://i.imgur.com/byfF6y7.png)
+![alt tag](http://i.imgur.com/VrBJqgK.png)
 
 # Querry(sql)
 ```
