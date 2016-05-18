@@ -80,4 +80,13 @@ INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (1,19);
 INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (2,3);
 INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (2,23);
 INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (3,8);
+
+
+
+
+INSERT INTO `organisations_administrators` (`person_id`, `organisation_id`) VALUES
+(1, 1),
+(1, 2),
+(2, 2),
+(6, 3);
 ```
