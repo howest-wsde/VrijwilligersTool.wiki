@@ -82,11 +82,6 @@ INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (2,23);
 INSERT INTO `vacancy_has_skill` (`vacancy_id`,`skill_id`) VALUES (3,8);
 
 
-
-
 INSERT INTO `organisations_administrators` (`person_id`, `organisation_id`) VALUES
-(1, 1),
-(1, 2),
-(2, 2),
-(6, 3);
+(1, 1), (1, 2),  (2,1),  (2,2), (3,1), (3, 2), (4, 1), (4, 3), (5, 1), (5, 2),  (6, 1), (6, 3);
 ```
