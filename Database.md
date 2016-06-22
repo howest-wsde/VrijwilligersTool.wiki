@@ -20,4 +20,4 @@ php bin/console doctrine:schema:update --force
 
 ## Schema
 
-![DBase Schema](http://imgur.com/FSaFC9l)
+![DBase Schema](http://i.imgur.com/FSaFC9l.png)
