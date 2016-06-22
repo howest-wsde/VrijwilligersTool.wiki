@@ -20,4 +20,4 @@ php bin/console doctrine:schema:update --force
 
 ## Schema
 
-![alt tag](http://i.imgur.com/VrBJqgK.png)
+![DBase Schema](http://imgur.com/FSaFC9l)
