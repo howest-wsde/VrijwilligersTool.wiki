@@ -1,5 +1,5 @@
- php bin/console rv:digest 2
+ php bin/console rv:digest 2 --env=prod
 
- php bin/console rv:digest 3
+ php bin/console rv:digest 3 --env=prod
 
- php bin/console rv:digest 4
+ php bin/console rv:digest 4 --env=prod
