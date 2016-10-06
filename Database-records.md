@@ -1,4 +1,5 @@
 
+```
 INSERT INTO `testquestion` (`id`, `question`, `weight`) VALUES(1, 'Wat vind je het leukst? ', 1);
 INSERT INTO `testquestion` (`id`, `question`, `weight`) VALUES(2, 'Wat is jouw sterkte?', 2);
 INSERT INTO `testquestion` (`id`, `question`, `weight`) VALUES(3, 'Er wordt een feest georganiseerd. Wat doe jij? ', 3);
@@ -28,5 +29,5 @@ INSERT INTO `testanswer` (`id`, `question_id`, `answer`, `weight`, `skill`, `typ
 INSERT INTO `testanswer` (`id`, `question_id`, `answer`, `weight`, `skill`, `type1score`, `type2score`, `type3score`, `type4score`, `type5score`) VALUES(23, 5, 'ik kan goed in een groep werken', 1, 52, 8, 5, 3, 9, 3);
 INSERT INTO `testanswer` (`id`, `question_id`, `answer`, `weight`, `skill`, `type1score`, `type2score`, `type3score`, `type4score`, `type5score`) VALUES(24, 5, 'ik vind het leuk om in de tuin te werken', 1, 16, 3, 9, 3, 3, 9);
 INSERT INTO `testanswer` (`id`, `question_id`, `answer`, `weight`, `skill`, `type1score`, `type2score`, `type3score`, `type4score`, `type5score`) VALUES(25, 5, 'ik vind het leuk om te klussen in huis', 1, 10, 3, 9, 3, 5, 5);
-
+```
 
