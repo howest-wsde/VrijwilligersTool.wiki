@@ -1,5 +1,8 @@
 # ElasticSearch 
 
+> Probably ES version 2.4 https://www.elastic.co/downloads/past-releases/elasticsearch-2-4-0
+
+
 We use the FOSElasticaBundle by and large.  To find out how and why we configured it as we did, read [the documentation of that bundle](https://github.com/FriendsOfSymfony/FOSElasticaBundle/blob/master/Resources/doc/index.md).
 
 ## Read all in index
