@@ -1,3 +1,5 @@
 post registration https://github.com/howest-wsde/VrijwilligersTool/issues/421
 
 infopop bring to front https://github.com/howest-wsde/VrijwilligersTool/issues/423
+
+renaming header buttons (dashboard & mijn profiel) https://github.com/howest-wsde/VrijwilligersTool/issues/425
