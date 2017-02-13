@@ -13,3 +13,5 @@
 > oplijsten van bemiddelde personen bij een organisatie https://github.com/howest-wsde/VrijwilligersTool/issues/426
 
 > volgorde aangepast bij registratie https://i.imgur.com/g8GUUJY.png
+
+> titels toegevoegd bij vrijwilligerstest ![](https://i.imgur.com/o7U5jT5.png)
