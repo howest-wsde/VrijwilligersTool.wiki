@@ -15,3 +15,5 @@
 > volgorde aangepast bij registratie https://i.imgur.com/g8GUUJY.png
 
 > titels toegevoegd bij vrijwilligerstest ![](https://i.imgur.com/o7U5jT5.png)
+
+> functionaliteit om website te renamen naar bv. Genk vrijwilligt
