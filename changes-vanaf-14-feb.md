@@ -1,3 +1,7 @@
 > profile pics op beheerpagina's https://github.com/howest-wsde/VrijwilligersTool/issues/434 https://github.com/howest-wsde/VrijwilligersTool/tree/dev2_profile-pictures
 
 > sitemap toegevoegd om beter vindbaar te zijn op google
+
+> meta tags om beter vindbaar te zijn op google
+
+> language select knop: https://github.com/howest-wsde/VrijwilligersTool/issues/444 https://github.com/howest-wsde/VrijwilligersTool/pull/447
