@@ -5,3 +5,5 @@
 > meta tags om beter vindbaar te zijn op google
 
 > language select knop: https://github.com/howest-wsde/VrijwilligersTool/issues/444 https://github.com/howest-wsde/VrijwilligersTool/pull/447
+
+> vulnerability scans uitgevoerd
