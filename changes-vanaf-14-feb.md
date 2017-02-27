@@ -7,3 +7,5 @@
 > language select knop: https://github.com/howest-wsde/VrijwilligersTool/issues/444 https://github.com/howest-wsde/VrijwilligersTool/pull/447
 
 > vulnerability scans uitgevoerd
+
+> typo/TODO https://github.com/howest-wsde/VrijwilligersTool/issues/451
