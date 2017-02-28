@@ -9,3 +9,6 @@
 > vulnerability scans uitgevoerd
 
 > typo/TODO https://github.com/howest-wsde/VrijwilligersTool/issues/451
+
+> security fix waar iedereen testimonials mag submitten.
+> TODO: database updaten.
