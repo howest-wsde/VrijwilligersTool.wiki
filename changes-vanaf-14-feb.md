@@ -17,3 +17,5 @@
 > terminologie veranderd conform vergadering februari https://github.com/howest-wsde/VrijwilligersTool/issues/455
 
 > zoeken op persoon niet meer mogelijk: https://github.com/howest-wsde/VrijwilligersTool/issues/456
+
+> fout opgelost waar zoekmachine ook afgesloten vacatures en verwijderde organisaties toonde https://github.com/howest-wsde/VrijwilligersTool/issues/458
