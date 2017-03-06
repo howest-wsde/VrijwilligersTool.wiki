@@ -11,3 +11,5 @@
 > typo/TODO https://github.com/howest-wsde/VrijwilligersTool/issues/451
 
 > security fixed waar iedereen testimonials kon submitten.
+
+> foutje opgelost met rare tekst in emails: https://i.imgur.com/AIpdcl0.png
