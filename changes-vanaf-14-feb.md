@@ -13,3 +13,5 @@
 > security fixed waar iedereen testimonials kon submitten.
 
 > foutje opgelost met rare tekst in emails: https://i.imgur.com/AIpdcl0.png
+
+> terminologie veranderd conform vergadering februari https://i.imgur.com/vYJuW5w.png
