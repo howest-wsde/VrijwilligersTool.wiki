@@ -25,3 +25,5 @@
 > cijfers aangepast: https://github.com/howest-wsde/VrijwilligersTool/commit/588e48bd30f595292262ab27102b3de5e02d208f
 
 > Placeholders verwijderd van uit de tijd dat er nog ene stagair aan werkte: https://github.com/howest-wsde/VrijwilligersTool/commit/94519621dfe6245454b097305946d4728a58df6c
+
+> file uplaod validation: https://github.com/howest-wsde/VrijwilligersTool/issues/453
