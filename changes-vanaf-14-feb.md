@@ -22,4 +22,4 @@
 
 > privacy en legale voorwaarden toegevoegd: https://github.com/howest-wsde/VrijwilligersTool/commit/b0a277a806d3058ace6cad1dc62bd0503ebafbf1
 
->cijfers aangepast: De kostenvergoedingen voor het vrijwilligerswerk in 2017, bedragen maximum 33.36 euro per dag met een maximum van 1334,55 euro per jaar. 
+>cijfers aangepast: https://github.com/howest-wsde/VrijwilligersTool/commit/588e48bd30f595292262ab27102b3de5e02d208f
